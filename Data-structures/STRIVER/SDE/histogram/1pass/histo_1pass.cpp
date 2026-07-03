@@ -18,7 +18,7 @@ class Solution{//b1
 
             int largest_rect(){//b3
                     int maxy = INT_MIN;
-                    for(int i = 0 ; i < len ; ++i){//b4
+                    for(int i = 0 ; i <= len ; ++i){//b4
                             while(!st.empty() && (i==len || height[st.top()] >= height[i])){//b5
                                 int h = height[st.top()];
                                 st.pop();
@@ -27,7 +27,8 @@ class Solution{//b1
                                 else width = i - st.top() - 1;
                                 maxy = max(maxy , (h * width));
                             }//b5
-                            st.push(i);
+                            if(i < len)
+                                st.push(i);
                     }//b4   
                     return maxy;
             }//b3
