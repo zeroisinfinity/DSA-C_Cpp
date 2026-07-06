@@ -11,9 +11,8 @@ int lcs(int i , int j){//b3
 		return 0;
 	}//b5
 	if(mem[i][j] != -1) return mem[i][j];
-	if(str[0][i] == str[1][j]) mem[i][j] = 1 + lcs(i-1,j-1);
-	else mem[i][j] = max(lcs(i - 1 , j) , lcs(i , j - 1));
-	return mem[i][j];
+	if(str[0][i] == str[1][j]) return mem[i][j] = 1 + lcs(i-1,j-1);
+	else return mem[i][j] = max(lcs(i - 1 , j) , lcs(i , j - 1));
 	
 }//b3
  

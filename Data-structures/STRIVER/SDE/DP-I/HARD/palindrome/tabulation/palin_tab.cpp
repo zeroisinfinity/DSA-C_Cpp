@@ -10,11 +10,13 @@ class Solution{//b1
             string text;
             int len;
             vector<int> tab;
+            vector<vector<bool>> ispalin
 
             Solution(string str){//b2
                     text = str;
                     len = str.length();
                     tab = vector(len + 1 , 0);
+                    ispalin = vector(len , vector<bool>(len,false));
             }//b2
 
             int part(int i){//b3
