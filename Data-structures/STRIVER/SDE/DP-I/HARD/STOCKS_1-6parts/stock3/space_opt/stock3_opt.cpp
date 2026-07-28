@@ -34,7 +34,7 @@ class Solution{//b1
                         prev = curr;
 
                 }//b4
-                return prev[1][2]);
+                return prev[1][2];
             }//b3
 };//b1
 

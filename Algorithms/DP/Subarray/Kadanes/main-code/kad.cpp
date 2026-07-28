@@ -14,7 +14,7 @@ int main(){//b1
         int prevsum = arr[0];
         int start = 0, end , br = 0;
 
-        for(int i = 1 ; i < 7 ; ++i){//b2
+        for(int i = 1 ; i < 15 ; ++i){//b2
             if(prevsum < 0){//b5
                 prevsum = arr[i];
                 br = i;
