@@ -283,7 +283,6 @@
 **Definition:** C++ `std::string` has no built-in `count()` member function. Use `find()` repeatedly in a loop.
 
 ### Non-overlapping occurrences
-
 ```cpp
 string s = "aaaaa";
 string sub = "aa";
@@ -295,7 +294,7 @@ while ((pos = s.find(sub, pos)) != string::npos) {
     count++;
     pos += sub.length();
 }
-
+```
 ## Python — str.index()
 
 **Definition:** Returns the index of the first occurrence of a substring. Raises `ValueError` if not found.
